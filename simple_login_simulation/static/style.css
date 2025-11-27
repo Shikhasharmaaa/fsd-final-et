@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f8fafc, #e8f0ff);
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 6px 30px rgba(30, 60, 120, 0.08);
+  width: 320px;
+}
+h1 { margin-top: 0; }
+label { display:block; margin-top:12px; font-size:14px; }
+input[type=text], input[type=password] {
+  width:100%; padding:10px; margin-top:6px; box-sizing:border-box; border-radius:6px; border:1px solid #ddd;
+}
+button {
+  margin-top:16px; width:100%; padding:10px; border:none; border-radius:8px; cursor:pointer;
+  background: linear-gradient(90deg,#4f46e5,#06b6d4); color:white; font-weight:600;
+}
+.muted { font-size:13px; color:#6b7280; margin-top:12px; }
+.messages { margin-bottom:10px; }
+.alert { padding:8px; border-radius:6px; margin-bottom:6px; font-size:14px; }
+.alert.success { background:#ecfdf5; color:#065f46; border:1px solid #bbf7d0; }
+.alert.info { background:#eef2ff; color:#3730a3; border:1px solid #c7d2fe; }
+.alert.warning { background:#fff7ed; color:#92400e; border:1px solid #ffedd5; }
+.alert.danger { background:#fff1f2; color:#7f1d1d; border:1px solid #fecaca; }
